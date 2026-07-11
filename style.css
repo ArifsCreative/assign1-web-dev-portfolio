@@ -4,6 +4,9 @@
   font-family: "Open Sans", sans-serif;
 }
 
+img {
+  max-width: 100%;
+}
 /* common style */
 .common-btn {
   background-color: #1d4ed8;
@@ -50,6 +53,7 @@ ul li a {
 /* Hero Section Style */
 
 .hero-parent {
+  max-width: 100%;
   display: flex;
   align-items: center;
   text-align: center;
@@ -57,26 +61,260 @@ ul li a {
 
 .hero-content {
   position: absolute;
-  top: 50%;
-  left: 10%;
+  text-align: center;
+
 }
 .hero-img {
   position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
   width: 100%;
 }
 
 .hero-img img {
     width: 100%;
-    height: 100%;
 }
 
 .hero-content h2 {
   font-size: 50px;
   color: white;
+  margin-bottom: 40px;
 }
 
 .hero-content p {
-  font-size: 18px;
+  font-size: 20px;
   color: white;
-  margin-bottom: 60px;
+  margin-bottom: 300px;
+}
+
+/* speaker card section */
+
+.speakers {
+  width: 90%;
+  max-width: 1200px;
+  margin: 50px;
+}
+
+.speakers h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 35px;
+}
+
+.speaker-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+}
+
+
+.speaker-card {
+  border: 1px white;
+  overflow:hidden;
+}
+
+.speaker-content {
+  padding: 18px;
+}
+
+
+.speaker-content h6 {
+  color: #2563EB;
+  font-size: 12px;
+}
+
+.speaker-content h3 {
+  margin: 8px 0;
+  font-size: 20px;
+}
+
+
+.speaker-content p {
+  color: #575757;
+  font-size: 14px;
+}
+
+.content small{
+    color:#3569ff;
+    font-size:12px;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+
+
+.content p{
+    color:#666;
+    font-size:15px;
+}
+
+/* Pricing card section */
+
+.pricing {
+  max-width: 1200px;
+  margin: 70px;
+  padding: 20px;
+
+}
+
+
+.Pricing-heading {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.Pricing-heading h1 {
+  font-size: 40px;
+  color: #0D1B2A;
+}
+
+.Pricing-heading p {
+  margin-top: 15px;
+  color: #575757;
+}
+
+
+.pricing-cards {
+  display: flex;
+  gap: 25px;
+  justify-content: center;
+  flex-wrap: wrap;
+
+}
+
+.card {
+  width: 250px;
+  border: 1px solid white;
+  border-radius: 10px;
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  
+}
+
+.plan-name {
+    font-size: 12px;
+    font-weight: bold;
+    color: #888;
+    letter-spacing: 1px;
+}
+
+.plan-name-pro {
+  color: #2563EB;
+}
+
+.card h2 {
+    font-size: 42px;
+    margin: 10px 0 5px;
+}
+
+.card h6 {
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.card ul {
+    list-style: none;
+    flex: 1;
+    flex-direction: column;
+    display: inline-block;
+}
+
+.card ul li {
+    margin-bottom: 14px;
+    color: #444;
+    font-size: 15px;
+    position: relative;
+    padding-left: 20px;
+}
+
+.card ul li::before {
+    content: "•";
+    color: #2563EB;
+    position: absolute;
+    left: 0;
+}
+
+.card button {
+    margin-top: 20px;
+    padding: 12px;
+    border: 1px solid #2563eb;
+    border-radius: 8px;
+    background: white;
+    color: #2563eb;
+    cursor: pointer;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.card button:hover {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-cu h4 {
+  color: black;
+}
+
+
+.pro {
+  background-color: #0D1B2A;
+  color: white;
+  border: none;
+}
+
+.pro ul li {
+  color: white;
+}
+
+/* Featured Card */
+/* .featured {
+    background: #0f172a;
+    color: white;
+    transform: scale(1.05);
+    border: none;
+}
+
+.featured .plan,
+.featured small,
+.featured ul li {
+    color: #d1d5db;
+}
+
+.featured ul li::before {
+    color: #60a5fa;
+}
+
+.featured button {
+    background: #2563eb;
+    color: white;
+    border: none;
+}
+
+.featured button:hover {
+    background: #1d4ed8;
+} */
+
+
+/* Footer */
+
+footer {
+  background-color: #0D1B2A;
+  padding: 30px;
+  text-align: center;
+}
+
+footer p {
+  color: white;
+}
+
+.footer-content {
+  display:flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
 }
