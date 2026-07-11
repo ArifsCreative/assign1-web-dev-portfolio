@@ -200,7 +200,7 @@ ul li a {
 }
 
 .plan-name-pro {
-  color: #2563EB;
+  color: #93C5FD;
 }
 
 .card h2 {
@@ -244,7 +244,6 @@ ul li a {
     color: #2563eb;
     cursor: pointer;
     font-weight: bold;
-    transition: .3s;
 }
 
 .card button:hover {
@@ -254,6 +253,10 @@ ul li a {
 
 .btn-cu h4 {
   color: black;
+}
+
+.btn-pro {
+  background-color: red;
 }
 
 
@@ -327,7 +330,7 @@ footer {
 }
 
 footer p {
-  color: white;
+  color: #FFFFFF;
 }
 
 .footer-content {
