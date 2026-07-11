@@ -91,7 +91,7 @@ ul li a {
 /* speaker card section */
 
 .speakers {
-  width: 90%;
+  width: 100%;
   max-width: 1200px;
   margin: 50px;
 }
@@ -135,7 +135,7 @@ ul li a {
   font-size: 14px;
 }
 
-.content small{
+.content h6{
     color:#3569ff;
     font-size:12px;
     font-weight:bold;
@@ -267,34 +267,56 @@ ul li a {
   color: white;
 }
 
-/* Featured Card */
-/* .featured {
-    background: #0f172a;
-    color: white;
-    transform: scale(1.05);
-    border: none;
+
+/* Faq section */
+.faq {
+    max-width: 1000px;
+    margin: 80px auto;
+    padding: 20px;
 }
 
-.featured .plan,
-.featured small,
-.featured ul li {
-    color: #d1d5db;
+.faq-title {
+    text-align: center;
+    margin-bottom: 40px;
 }
 
-.featured ul li::before {
-    color: #60a5fa;
+.faq-title h2 {
+    font-size: 36px;
+    color: #222;
 }
 
-.featured button {
-    background: #2563eb;
-    color: white;
-    border: none;
+.faq-title p {
+    color: #666;
+    margin-top: 10px;
 }
 
-.featured button:hover {
-    background: #1d4ed8;
-} */
+.faq-container {
+    display: grid;
+    gap: 20px;
+}
 
+.faq-item {
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+.faq-item:hover {
+    border-color: #2563eb;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+.faq-item h3 {
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.faq-item p {
+    color: #666;
+    line-height: 1.6;
+}
 
 /* Footer */
 
