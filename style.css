@@ -42,12 +42,13 @@ ul {
   display: flex;
   justify-content: space-between;
   list-style: none;
-  gap: 12px;
+  gap: 18px;
   align-items: center;
 }
 
 ul li a {
   text-decoration: none;
+  color: #575757;
 }
 
 /* Hero Section Style */
@@ -62,7 +63,6 @@ ul li a {
 .hero-content {
   position: absolute;
   text-align: center;
-
 }
 .hero-img {
   position: relative;
@@ -73,7 +73,7 @@ ul li a {
 }
 
 .hero-img img {
-    width: 100%;
+  width: 100%;
 }
 
 .hero-content h2 {
@@ -108,19 +108,17 @@ ul li a {
   gap: 25px;
 }
 
-
 .speaker-card {
   border: 1px white;
-  overflow:hidden;
+  overflow: hidden;
 }
 
 .speaker-content {
   padding: 18px;
 }
 
-
 .speaker-content h6 {
-  color: #2563EB;
+  color: #2563eb;
   font-size: 12px;
 }
 
@@ -129,23 +127,21 @@ ul li a {
   font-size: 20px;
 }
 
-
 .speaker-content p {
   color: #575757;
   font-size: 14px;
 }
 
-.content h6{
-    color:#3569ff;
-    font-size:12px;
-    font-weight:bold;
-    text-transform:uppercase;
+.content h6 {
+  color: #3569ff;
+  font-size: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
 }
 
-
-.content p{
-    color:#666;
-    font-size:15px;
+.content p {
+  color: #666;
+  font-size: 15px;
 }
 
 /* Pricing card section */
@@ -154,9 +150,7 @@ ul li a {
   max-width: 1200px;
   margin: 70px;
   padding: 20px;
-
 }
-
 
 .Pricing-heading {
   text-align: center;
@@ -165,7 +159,7 @@ ul li a {
 
 .Pricing-heading h1 {
   font-size: 40px;
-  color: #0D1B2A;
+  color: #0d1b2a;
 }
 
 .Pricing-heading p {
@@ -173,95 +167,94 @@ ul li a {
   color: #575757;
 }
 
-
 .pricing-cards {
   display: flex;
   gap: 25px;
   justify-content: center;
-  flex-wrap: wrap;
-
 }
 
 .card {
-  width: 250px;
+  width: 280px;
   border: 1px solid white;
   border-radius: 10px;
   padding: 28px;
   display: flex;
   flex-direction: column;
-  
 }
 
 .plan-name {
-    font-size: 12px;
-    font-weight: bold;
-    color: #888;
-    letter-spacing: 1px;
+  font-size: 12px;
+  font-weight: bold;
+  color: #888;
+  letter-spacing: 1px;
 }
 
 .plan-name-pro {
-  color: #93C5FD;
+  color: #93c5fd;
 }
 
 .card h2 {
-    font-size: 42px;
-    margin: 10px 0 5px;
+  font-size: 42px;
+  margin: 10px 0 5px;
 }
 
 .card h6 {
-    color: #777;
-    margin-bottom: 20px;
+  color: #777;
+  margin-bottom: 20px;
 }
 
 .card ul {
-    list-style: none;
-    flex: 1;
-    flex-direction: column;
-    display: inline-block;
+  list-style: none;
+  flex: 1;
+  flex-direction: column;
+  display: inline-block;
 }
 
 .card ul li {
-    margin-bottom: 14px;
-    color: #444;
-    font-size: 15px;
-    position: relative;
-    padding-left: 20px;
+  margin-bottom: 14px;
+  color: #444;
+  font-size: 15px;
+  position: relative;
+  padding-left: 20px;
 }
 
 .card ul li::before {
-    content: "•";
-    color: #2563EB;
-    position: absolute;
-    left: 0;
+  content: "•";
+  color: #2563eb;
+  position: absolute;
+  left: 0;
 }
 
 .card button {
-    margin-top: 20px;
-    padding: 12px;
-    border: 1px solid #2563eb;
-    border-radius: 8px;
-    background: white;
-    color: #2563eb;
-    cursor: pointer;
-    font-weight: bold;
+  margin-top: 20px;
+  padding: 12px;
+  border: 1px solid #2563eb;
+  border-radius: 8px;
+  background: white;
+  color: #2563eb;
+  cursor: pointer;
+  font-weight: bold;
 }
 
 .card button:hover {
-    background: #2563eb;
-    color: white;
+  background: #2563eb;
+  color: white;
 }
 
 .btn-cu h4 {
   color: black;
 }
 
+.btn-cu h4:hover {
+  color: white;
+}
+
 .btn-pro {
   background-color: red;
 }
 
-
 .pro {
-  background-color: #0D1B2A;
+  background-color: #0d1b2a;
   color: white;
   border: none;
 }
@@ -270,71 +263,70 @@ ul li a {
   color: white;
 }
 
-
 /* Faq section with AI */
 .faq {
-    max-width: 1000px;
-    margin: 80px auto;
-    padding: 20px;
+  max-width: 1000px;
+  margin: 80px auto;
+  padding: 20px;
 }
 
 .faq-title {
-    text-align: center;
-    margin-bottom: 40px;
+  text-align: center;
+  margin-bottom: 40px;
 }
 
 .faq-title h2 {
-    font-size: 36px;
-    color: #222;
+  font-size: 36px;
+  color: #222;
 }
 
 .faq-title p {
-    color: #666;
-    margin-top: 10px;
+  color: #666;
+  margin-top: 10px;
 }
 
 .faq-container {
-    display: grid;
-    gap: 20px;
+  display: grid;
+  gap: 20px;
 }
 
 .faq-item {
-    background: #fff;
-    border: 1px solid #ddd;
-    border-radius: 10px;
-    padding: 20px;
-    transition: 0.3s;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  transition: 0.3s;
 }
 
 .faq-item:hover {
-    border-color: #2563eb;
-    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  border-color: #2563eb;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
 }
 
 .faq-item h3 {
-    margin-bottom: 10px;
-    color: #111;
+  margin-bottom: 10px;
+  color: #111;
 }
 
 .faq-item p {
-    color: #666;
-    line-height: 1.6;
+  color: #666;
+  line-height: 1.6;
 }
 
 /* Footer */
 
 footer {
-  background-color: #0D1B2A;
+  background-color: #0d1b2a;
   padding: 30px;
   text-align: center;
 }
 
 footer p {
-  color: #FFFFFF;
+  color: #ffffff;
 }
 
 .footer-content {
-  display:flex;
+  display: flex;
   justify-content: space-between;
   align-items: center;
 }
